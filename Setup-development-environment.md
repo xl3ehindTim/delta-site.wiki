@@ -1,9 +1,7 @@
-# Setting up the development environment
-
-## Requirements
+# Requirements
 - Xampp
 
-## Guide
+# Guide
 
 1. Download clean WordPress installation from [wordpress.org](https://wordpress.org/download/).
 2. Start Apache & MySQL in the Xampp control panel.

@@ -11,3 +11,5 @@
 6. Activate the delta theme under 'Appearence' -> 'Delta' -> 'Activate'.
 7. Import the database from the master branch for the remainder of the theme information.
 8. Flush the permalinks by opening 'Settings' -> 'Permalinks' -> 'Save changes'.
+
+Following these steps, you should be good to go! Make sure to keep the original repository up-to-date and happy programming! 

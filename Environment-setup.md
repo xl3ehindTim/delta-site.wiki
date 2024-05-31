@@ -1,6 +1,6 @@
 # Docker
 1. Run `docker compose up`
-2. Go to localhost/ and install the WordPress installation and follow the [installation guide](https://developer.wordpress.org/advanced-administration/before-install/howto-install/)
+2. Go to [localhost/](http://localhost/) and install the WordPress installation and follow the [installation guide](https://developer.wordpress.org/advanced-administration/before-install/howto-install/)
 3. Sign in to the WordPress admin panel at [localhost/wp-admin](http://localhost/wp-admin)
 4. Activate the delta theme under `Appearence` -> `Delta` -> `Activate`.
 5. Flush the permalinks by opening `Settings` -> `Permalinks` -> `Save changes`.

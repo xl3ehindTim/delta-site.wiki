@@ -1,1 +1,1 @@
-@ Delta Excellence Program
+Delta Excellence Program

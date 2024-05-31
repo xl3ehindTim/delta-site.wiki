@@ -9,7 +9,7 @@
 1. Download clean WordPress installation from [wordpress.org](https://wordpress.org/download/).
 2. Start Apache & MySQL in the Xampp control panel.
 3. Extract the downloaded WordPress setup into your Xampp -> htdocs folder.
-4. Go to localhost/ and install the WordPress installation and follow the [installation guide](https://developer.wordpress.org/advanced-administration/before-install/howto-install/)
+4. Go to [localhost/](http://localhost/) and install the WordPress installation and follow the [installation guide](https://developer.wordpress.org/advanced-administration/before-install/howto-install/)
 5. Sign in to the WordPress admin panel at [localhost/wp-admin](http://localhost/wp-admin)
 6. Activate the delta theme under `Appearence` -> `Delta` -> `Activate`.
 7. Import the database from the master branch for the remainder of the theme information at localhost/phpmyadmin -> `database name` -> import.

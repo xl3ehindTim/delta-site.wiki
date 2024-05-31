@@ -2,8 +2,8 @@
 1. Run `docker compose up`
 2. Go to localhost/ and install the WordPress installation and follow the [installation guide](https://developer.wordpress.org/advanced-administration/before-install/howto-install/)
 3. Sign in to localhost/wp-admin
-4. Activate the delta theme under 'Appearence' -> 'Delta' -> 'Activate'.
-5. Flush the permalinks by opening 'Settings' -> 'Permalinks' -> 'Save changes'.
+4. Activate the delta theme under `Appearence` -> `Delta` -> `Activate`.
+5. Flush the permalinks by opening `Settings` -> `Permalinks` -> `Save changes`.
 
 # Web server (Xampp)
 1. Download clean WordPress installation from [wordpress.org](https://wordpress.org/download/).
@@ -11,8 +11,8 @@
 3. Extract the downloaded WordPress setup into your Xampp -> htdocs folder.
 4. Go to localhost/ and install the WordPress installation and follow the [installation guide](https://developer.wordpress.org/advanced-administration/before-install/howto-install/)
 5. Sign in to localhost/wp-admin
-6. Activate the delta theme under 'Appearence' -> 'Delta' -> 'Activate'.
+6. Activate the delta theme under `Appearence` -> `Delta` -> `Activate`.
 7. Import the database from the master branch for the remainder of the theme information at localhost/phpmyadmin -> `database name` -> import.
-8. Flush the permalinks by opening 'Settings' -> 'Permalinks' -> 'Save changes'.
+8. Flush the permalinks by opening `Settings` -> `Permalinks` -> `Save changes`.
 
 Following these steps, you should be good to go! Make sure to keep the original repository up-to-date and happy programming! 

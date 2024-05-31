@@ -1,2 +1,1 @@
-Delta Excellence Program
-[Website](https://deltafontysict.nl/)
+[Delta Excellence Program](https://deltafontysict.nl/)

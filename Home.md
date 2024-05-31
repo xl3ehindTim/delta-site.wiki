@@ -5,3 +5,4 @@ This Wiki contains all the information that is required for setting up as well a
 Are you a first timer? These pages may be helpful to you!
 - [Environment setup](wiki/Environment-setup)
 - [Adding new pages](wiki/Adding-pages)
+- [Media file naming conventions](wiki/Media-file-naming-rules)

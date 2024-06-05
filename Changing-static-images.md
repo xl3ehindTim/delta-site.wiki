@@ -9,4 +9,4 @@ Static image reference list:
 - delta-team-photo: Delta team photo
 - workplace: Workplace
 
-For future additions keep in mind that you need to use the `get_attachment_url_by_slug` function to get the image based on the slug.
+For future additions keep in mind that you need to use the `get_attachment_url_by_slug(slug)` function to get the image based on the slug.

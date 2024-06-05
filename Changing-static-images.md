@@ -8,3 +8,5 @@ Static image reference list:
 - projects-hero: Projects page hero
 - delta-team-photo: Delta team photo
 - workplace: Workplace
+
+For future additions keep in mind that you need to use the `get_attachment_url_by_slug` function to get the image based on the slug.

@@ -27,11 +27,11 @@ This issue came forward when updating a project page. This was because the ModSe
 This was randomly adjusted to blue without any knowledge of changing it. 
 
 **Solution:** 
-	1. Go to WordPress admin portal.
-	2. Go to Appearance -> Themes.
-	3. Customize Delta.
-	4. Click Header Builder -> Hover over the header -> Edit this row.
-	5. Change the background color to transparent.
+1. Go to WordPress admin portal.
+2. Go to Appearance -> Themes.
+3. Customize Delta.
+4. Click Header Builder -> Hover over the header -> Edit this row.
+5. Change the background color to transparent.
 
 ### Footer not implemented
 **Problem/Error:** TODO BAS

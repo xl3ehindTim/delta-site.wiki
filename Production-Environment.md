@@ -3,16 +3,18 @@ To deploy the environment, you can use FTP to connect to the platform and upload
 
 ## Installation
 
-1. Configure the database on the Direct Admin platform.
-2. Download the latest WordPress files.
-3. Configure the ``wp-config.php`` file with the previous configured database, username and password. 
-4. Connect with plain FTP to the Direct Admin platform. (insecure) 
-5. Upload the WordPress files.
-6. Go to the website and follow the WordPress Setup
-7. Download the `wp-contents` and  `install.sql.zip` folder from the main branch.
-8. Copy the folder to the webserver by FTP.
-9. Go to the `phpmyadmin` portal of the webserver.
-10. Import  `install.sql.zip` into the WordPress database.
+1.	Set up the database on the Direct Admin platform. Create a database named delta_wordpress and an associated user with the same name.
+2.	Download the latest version of WordPress from here.
+3.	Edit the wp-config.php file with the previously configured database name, username, and password.
+4.	Connect to the Direct Admin platform using plain FTP (insecure). Use Filezilla with the DirectAdmin user login credentials.
+5.	Unzip the WordPress files and upload them to the public_html folder on the server via FTP.
+6.	Visit the website and complete the WordPress setup. Choose English as the language and create a user named “delta”.
+7.	Download the wp-contents and install.sql.zip files from the main branch.
+8.	Use FTP to copy these files to the public_html folder on the web server.
+9.	Access the phpMyAdmin portal on the web server.
+10.	Import the install.sql.zip file into the WordPress database.
+11.	Login into WordPress and activate the Delta theme in the Appearance tab.
+
 
 ## Troubleshoot
 Here are some issue's we came across when implementing the Delta website for the first time.

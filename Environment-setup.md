@@ -2,7 +2,7 @@
 1. Copy the `.env.example` file to `.env` and add the variables.
 2. Run `docker compose up -d`
 3. Go to [localhost/](http://localhost/), select a language and fill in the installation form.
-4. Import the database from the master branch for the theme information using [phpmyadmin](http://localhost:1337).
+4. Import the database from the master branch (install.sql.zip) for the theme information using [phpmyadmin](http://localhost:1337).
 5. Sign in to the WordPress admin panel at [localhost/wp-admin](http://localhost/wp-admin)
 6. Activate the delta theme under `Appearence` -> `Delta` -> `Activate`.
 

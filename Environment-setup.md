@@ -1,3 +1,5 @@
+Keep in mind that you will not have any of the images after setup since they are not part of the repository as they are interchangable on the production environment as well. Refer to [changing static images](wiki/Changing-static-images) to understand how you can add key images.
+
 # Docker
 1. Copy the `.env.example` file to `.env` and add the variables.
 2. Run `docker compose up -d`
@@ -17,7 +19,4 @@
 7. Import the database from the master branch for the remainder of the theme information at [localhost/wp-admin](http://localhost/wp-admin) -> `database name` -> import.
 8. Flush the permalinks by opening `Settings` -> `Permalinks` -> `Save changes`.
 
-Following these steps, you should be good to go! Make sure to keep the original repository up-to-date and happy programming! 
-
-# NOTES
-Keep in mind that you will not have any of the images since they are not part of the repository as they are interchangable on the production environment as well. Refer to [changing static images](wiki/Changing-static-images) to understand how you can add key images.
+Following these steps, you should be good to go! Make sure to keep the original repository up-to-date and happy programming!

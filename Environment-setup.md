@@ -18,3 +18,6 @@
 8. Flush the permalinks by opening `Settings` -> `Permalinks` -> `Save changes`.
 
 Following these steps, you should be good to go! Make sure to keep the original repository up-to-date and happy programming! 
+
+# NOTES
+Keep in mind that you will not have any of the images since they are not part of the repository as they are interchangable on the production environment as well. Refer to [changing static images](wiki/Changing-static-images) to understand how you can add key images.

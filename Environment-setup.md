@@ -19,4 +19,4 @@ Keep in mind that you will not have any of the images after setup since they are
 7. Import the database from the master branch for the remainder of the theme information at [localhost/wp-admin](http://localhost/wp-admin) -> `database name` -> import.
 8. Flush the permalinks by opening `Settings` -> `Permalinks` -> `Save changes`.
 
-Following these steps, you should be good to go! Make sure to keep the original repository up-to-date and happy programming!
+Following these steps, you should be good to go! Make sure to keep the original repository up-to-date and happy programming! Take a look at [development](wiki/Development) for more information!

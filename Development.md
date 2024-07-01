@@ -7,4 +7,6 @@ You can find the codebase in the `wp-content/themes/delta-child` folder. This in
 - `page-projects.php`: The projects page which leverages `WP_Query` to show the custom post types from Advanced Custom Fields.
 - `single-projects.php`: The detailed projects file. 
 
-Do you want to add a new page? Look at [adding pages](wiki/Adding-pages).
+Do you want to add a new page? Look at [adding pages](wiki/Adding-pages). 
+
+If you want to add new data to the WordPress CMS take a look at [Advanced Custom Fields](https://www.advancedcustomfields.com/). 
